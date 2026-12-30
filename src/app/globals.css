@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+    --color-ink: #1a1b1c;
+    --color-paper: #fcfcfc;
+    --color-panel: #f3f3f4;
+    --color-hover: #e1e1e2;
+    --color-muted: #a0a4ab;
+}
+
+@theme inline {
+    --font-sans: var(--font-inter-tight), sans-serif;
+}
+
+button,
+a,
+label {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: default;
+}
